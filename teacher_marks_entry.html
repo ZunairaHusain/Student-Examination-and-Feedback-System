@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Student Marks - EFS</title>
+    <!-- Reusing the same CSS file from the teacher dashboard -->
+    <link rel="stylesheet" href="teacher_marks_entrystyle.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="header-content">
+            <h1>Teacher Dashboard</h1>
+            <p>Module: Student Marks Entry</p>
+        </div>
+        <a href="teacherlogin.html" class="logout-btn">Logout</a>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="dashboard-grid">
+
+            <!-- Main Marks Entry Card -->
+            <section class="card marks-entry-card">
+                <h2>Enter Student Marks</h2>
+                <p>Select a student and subject, then enter the marks.</p>
+                
+                <form action="marks_entry_success.html" method="GET">
+                    <div class="form-group">
+                        <label for="student-select">Select Student</label>
+                        <select id="student-select" name="student_id" required>
+                            <option value="">-- Choose a Student --</option>
+                            <option value="1001">Anaya Khan (2025-1001)</option>
+                            <option value="1002">Rohan Sharma (2025-1002)</option>
+                            <option value="1003">Priya Singh (2025-1003)</option>
+                            <option value="1004">Michael D'souza (2025-1004)</option>
+                            <option value="1005">Aisha (2025-1005)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject-select">Select Subject</label>
+                        <select id="subject-select" name="subject" required>
+                            <option value="">-- Choose a Subject --</option>
+                            <option value="dstl">Discrete Structures and Theory of Logics</option>
+                            <option value="ds">Data Structure</option>
+                            <option value="coa">Computer Organization Architecture</option>
+                            <option value="cs">Cyber Security</option>
+                            <option value="uhv">Universal Human Values</option>
+                        </select>
+                    </div>
+
+                    <!-- Marks Input Fields -->
+                    <div class="marks-input-row">
+                        <div class="form-group small-input">
+                            <label for="marks-obtained">Marks Obtained</label>
+                            <input type="number" id="marks-obtained" name="marks_obtained" min="0" max="100" placeholder="e.g., 85" required>
+                        </div>
+                        <div class="form-group small-input">
+                            <label for="total-marks">Total Marks</label>
+                            <input type="number" id="total-marks" name="total_marks" value="100" readonly>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Comments (Optional)</label>
+                        <textarea id="comments" name="comments" placeholder="e.g., 'Excellent work on the final project.'"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Marks</button>
+                </form>
+
+                <a href="teacherdashboard.html" class="back-link">← Back to Dashboard</a>
+            </section>
+
+            <!-- A simple side card for context -->
+            <aside class="sidebar">
+                <div class="card overview-card">
+                    <h3>Instructions</h3>
+                    <p>Ensure marks are entered correctly. Submissions are final and will be visible to students after processing.</p>
+                </div>
+            </aside>
+            
+        </div>
+    </main>
+    
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - EFS</title>
+    <!-- This CSS file (dashboardstyles.css) will fix your alignment -->
+    <link rel="stylesheet" href="student_dashboardstyles.css"> 
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="header-content">
+            <h1>Welcome, ANAYA KHAN</h1>
+            <p>Your Academic Summary at a glance.</p>
+        </div>
+        <a href="studentlogin.html" class="logout-btn">Logout</a>
+    </header>
+
+    <main class="dashboard-main">
+
+        <!-- Summary Grid: Profile and Attendance -->
+        <section class="summary-grid">
+            
+            <!-- Student Profile Card -->
+            <div class="card profile-card">
+                <h2>My Details</h2>
+                <div class="profile-info">
+                    <p><strong>Student ID:</strong> 2025-1001</p>
+                    <p><strong>Program:</strong> Computer Science And Engineering</p>
+                    <p><strong>Email:</strong> anayakhan@uni.edu</p>
+                    <p><strong>Advisor:</strong> Dr. Lopamudra Mohanty</p>
+                </div>
+            </div>
+
+            <!-- Attendance Overview Card -->
+            <div class="card attendance-card">
+                <h2>Attendance Overview</h2>
+                <p>Overall Percentage: 85%</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" style="width: 85%;"></div>
+                </div>
+                <div class="attendance-status">
+                    <span class="status-pass">On Track</span> | 
+                    <a href="#" class="details-link">View Details</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Marks / Grades Section -->
+        <section class="marksheet-section card">
+            <h2>Marksheet & Performance</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Credit Hours</th>
+                            <th>Grade</th>
+                            <th>Marks (%)</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Discrete Structures and Theory of Logics</td>
+                            <td>4</td>
+                            <td>A-</td>
+                            <td>88%</td>
+                            <td><span class="badge status-pass">Pass</span></td>
+                        </tr>
+                        <tr>
+                            <td>Data Structure</td>
+                            <td>3</td>
+                            <td>B+</td>
+                            <td>82%</td>
+                            <td><span class="badge status-pass">Pass</span></td>
+                        </tr>
+                        <tr>
+                            <td>Computer Organization Architecture</td>
+                            <td>3</td>
+                            <td>C</td>
+                            <td>68%</td>
+                            <td><span class="badge status-warning">Review</span></td>
+                        </tr>
+                        <tr>
+                            <td>Cyber Security</td>
+                            <td>4</td>
+                            <td>A</td>
+                            <td>95%</td>
+                            <td><span class="badge status-pass">Pass</span></td>
+                        </tr>
+                        <tr>
+                            <td>Universal Human Values And Professional Ethics</td>
+                            <td>3</td>
+                            <td>F</td>
+                            <td>45%</td>
+                            <td><span class="badge status-fail">Fail</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 
+          FIXED SECTION: 
+          The entire feedback page was pasted inside the "href" below.
+          I have replaced it with the correct, simple link.
+        -->
+        <section class="feedback-placeholder card">
+            <h3>Need to submit feedback?</h3>
+            <p>Click here to provide feedback on your latest courses or exams.</p>
+            <a href="studentfeedback.html" class="feedback-btn">Submit Course Feedback</a>
+        </section>
+
+    </main>
+
+</body>
+</html>
+

@@ -1,0 +1,96 @@
+/* --- Global Resets & Typography --- */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Light background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Header Styling --- */
+.site-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #2c3e50; /* Dark header background */
+    color: white;
+    margin-bottom: 30px;
+}
+
+.site-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5em;
+}
+
+.site-header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+/* --- Main Module Container (Grid) --- */
+.module-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    /* Grid layout for 3 columns on large screens */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; /* Space between cards */
+}
+
+/* --- Module Card Styling --- */
+.module-card {
+    display: block; /* Make the anchor tag a block element */
+    text-decoration: none; /* Remove underline from links */
+    color: inherit;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.module-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.module-icon {
+    font-size: 3em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.module-card h2 {
+    margin: 10px 0;
+    font-size: 1.8em;
+}
+
+.module-card p {
+    font-size: 1em;
+    color: #666;
+}
+
+/* --- Color Coding for Clarity --- */
+.student {
+    border-bottom: 5px solid #3498db; /* Blue for Student */
+}
+
+.teacher {
+    border-bottom: 5px solid #2ecc71; /* Green for Teacher */
+}
+
+.admin {
+    border-bottom: 5px solid #e74c3c; /* Red for Admin */
+}
+
+/* --- Footer Styling --- */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+    color: #777;
+    font-size: 0.9em;
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - EFS</title>
+    <style>
+        /* Simple Internal CSS (Consistent with other login pages) */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            width: 90%;
+            max-width: 400px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        /* Red theme for Admin */
+        .login-btn {
+            background-color: #e74c3c; 
+        }
+
+        .login-btn:hover {
+            background-color: #c0392b;
+        }
+
+        .link-container a {
+            color: #e74c3c;
+        }
+
+        /* --- Shared Styles (Copied from student login) --- */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; 
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 10px;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 10px;
+        }
+
+        .link-container {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+        
+        .link-container p {
+            margin: 5px 0;
+        }
+
+        .link-container a {
+            text-decoration: none;
+        }
+        .link-container a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <h1>Admin Login</h1>
+        
+        <!-- The ID 'login-form' is used by the JavaScript -->
+        <form id="login-form">
+            <div class="form-group">
+                <label for="email">Admin Email</label>
+                <!-- Changed type to 'email' for better validation -->
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <!-- The ID 'error-msg' is used by the JavaScript -->
+            <div id="error-msg" class="error-message">
+                Invalid email or password. Please try again.
+            </div>
+
+            <button type="submit" class="login-btn">Log In</button>
+        </form>
+
+        <div class="link-container">
+            <p>
+                <a href="index.html">← Back to Role Selection</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // --- Simple Hardcoded Login Logic ---
+
+        // 1. Get references to the form, inputs, and error message
+        const loginForm = document.getElementById('login-form');
+        const emailInput = document.getElementById('email');
+        const passwordInput = document.getElementById('password');
+        const errorMessage = document.getElementById('error-msg');
+
+        // 2. Add an event listener for the 'submit' event
+        loginForm.addEventListener('submit', function(event) {
+            
+            // Prevent the form from actually submitting (which causes a page refresh)
+            event.preventDefault(); 
+
+            // 3. Get the values from the input fields
+            const email = emailInput.value;
+            const password = passwordInput.value;
+
+            // 4. Check if they match the hardcoded values
+            if (email === 'admin@example.com' && password === 'admin123') {
+                // SUCCESS: Redirect to the admin dashboard
+                // Make sure you create a file named 'admin_dashboard.html'
+                window.location.href = 'admin_dashboard.html';
+            } else {
+                // FAILURE: Show the error message
+                errorMessage.style.display = 'block';
+            }
+        });
+    </script>
+
+</body>
+</html>
+

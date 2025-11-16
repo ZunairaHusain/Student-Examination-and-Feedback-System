@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EFS</title>
+    <!-- Links to the new Admin CSS file -->
+    <link rel="stylesheet" href="admin_dashboard_style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="header-content">
+            <h1>Admin Dashboard</h1>
+            <p>System Management and Announcements</p>
+        </div>
+        <a href="admin_login.html" class="logout-btn">Logout</a>
+    </header>
+
+    <main class="dashboard-main">
+
+        <!-- Main Grid Layout -->
+        <div class="dashboard-grid">
+
+            <!-- Make Announcement Card (Main Feature) -->
+            <section class="card announcement-card">
+                <h2>Make an Announcement</h2>
+                <p>This message will be broadcast to all users.</p>
+                
+                <!-- This form will link to the success page -->
+                <form action="announcement_success.html" method="GET">
+                    <div class="form-group">
+                        <label for="announcement-title">Announcement Title</label>
+                        <input type="text" id="announcement-title" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="announcement-body">Message</label>
+                        <textarea id="announcement-body" name="message" rows="6" required placeholder="Enter your announcement here..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Post Announcement</button>
+                </form>
+            </section>
+
+            <!-- Side Cards -->
+            <aside class="sidebar">
+                <!-- Manage Users Card -->
+                <div class="card user-manage-card">
+                    <h3>Manage Users</h3>
+                    <p>Add, remove, or edit user accounts.</p>
+                    <!-- These are placeholder links for future pages -->
+                    <a href="#" class="manage-btn student-btn">Manage Students</a>
+                    <a href="#" class="manage-btn teacher-btn">Manage Teachers</a>
+                </div>
+
+                <!-- System Stats Card -->
+                <div class="card overview-card">
+                    <h3>System Stats</h3>
+                    <p><strong>Total Students:</strong> 1,280</p>
+                    <p><strong>Total Teachers:</strong> 45</p>
+                    <p><strong>Courses:</strong> 82</p>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+    
+</body>
+</html>

@@ -1,0 +1,235 @@
+/* --- Global Styles --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* --- Header --- */
+.dashboard-header {
+    background-color: #2c3e50; /* Dark header */
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.dashboard-header p {
+    margin: 0;
+    font-size: 1em;
+    opacity: 0.8;
+}
+
+.logout-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+/* --- Main Layout --- */
+.dashboard-main {
+    padding: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- Card Base Style --- */
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* --- Dashboard Grid Layout --- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2/3 for attendance, 1/3 for sidebar */
+    gap: 25px;
+}
+
+/* --- Attendance Card --- */
+.attendance-card h2 {
+    margin-top: 0;
+    color: #34495e;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+}
+
+.attendance-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.student-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.student-row:hover {
+    background-color: #f9f9f9;
+}
+
+.student-row label {
+    font-weight: 500;
+    color: #555;
+}
+
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Custom Checkbox Appearance */
+.checkbox-wrapper input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.status-label {
+    font-weight: bold;
+    font-size: 0.9em;
+    padding: 4px 8px;
+    border-radius: 4px;
+    width: 60px;
+    text-align: center;
+}
+
+.status-label.present {
+    color: #27ae60;
+    background-color: #eaf8f0;
+}
+
+.status-label.absent {
+    color: #c0392b;
+    background-color: #fbebe9;
+}
+
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #2ecc71; /* Teacher Green */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #27ae60;
+}
+
+.submit-message {
+    text-align: center;
+    color: #27ae60;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* --- Sidebar Cards --- */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.overview-card h3,
+.feedback-card h3 {
+    margin-top: 0;
+    color: #34495e;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+}
+
+.overview-card p {
+    font-size: 1.05em;
+    line-height: 1.6;
+}
+.overview-card p strong {
+    color: #555;
+}
+#attendance-stat {
+    font-weight: bold;
+    color: #2ecc71;
+}
+
+.feedback-card .feedback-btn {
+    display: inline-block;
+    background-color: #3498db; /* Blue, as it's a secondary action */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.feedback-card .feedback-btn:hover {
+    background-color: #2980b9;
+}
+
+
+/* --- Responsive --- */
+@media (max-width: 1100px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr; /* Stack columns on smaller screens */
+    }
+
+    .attendance-list {
+        max-height: none; /* Remove height limit when stacked */
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-main {
+        padding: 15px;
+    }
+    .card {
+        padding: 20px;
+    }
+    .dashboard-header {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .student-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+

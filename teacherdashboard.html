@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+s    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard - EFS</title>
+    <!-- FIX 1: Added underscore to CSS file name -->
+    <link rel="stylesheet" href="teacher_dashboardstyle.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="header-content">
+            <h1>Teacher Dashboard</h1>
+            <p>Welcome, manage your classes and students.</p>
+        </div>
+        <!-- FIX 2: Added underscore to login file name -->
+        <a href="teacherlogin.html" class="logout-btn">Logout</a>
+    </header>
+
+    <main class="dashboard-main">
+
+        <!-- Main Grid Layout -->
+        <div class="dashboard-grid">
+
+            <!-- Attendance Marking Card (Main Feature) -->
+            <section class="card attendance-card">
+                <h2>Mark Today's Attendance (Section: CS-A)</h2>
+                <!-- 
+                    MODIFICATION: Changed action="#" to "attendance_success.html"
+                -->
+                <form id="attendance-form" action="attendance_success.html" method="GET">
+                    <div class="attendance-list">
+                        <!-- Student Row -->
+                        <div class="student-row">
+                            <label for="student-1">Anaya Khan (2025-1001)</label>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="student-1" name="student-1" checked>
+                                <label class="status-label present">Present</label>
+                            </div>
+                        </div>
+                        <!-- Student Row -->
+                        <div class="student-row">
+                            <label for="student-2">Rohan Sharma (2025-1002)</label>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="student-2" name="student-2" checked>
+                                <label class="status-label present">Present</label>
+                            </div>
+                        </div>
+                        <!-- Student Row -->
+                        <div class="student-row">
+                            <label for="student-3">Priya Singh (2025-1003)</label>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="student-3" name="student-3">
+                                <label class="status-label absent">Absent</label>
+                            </div>
+                        </div>
+                        <!-- Student Row -->
+                        <div class="student-row">
+                            <label for="student-4">Michael D'souza (2025-1004)</label>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="student-4" name="student-4" checked>
+                                <label class="status-label present">Present</label>
+                            </div>
+                        </div>
+                         <!-- Student Row -->
+                         <div class="student-row">
+                            <label for="student-5">Aisha (2025-1005)</label>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="student-5" name="student-5" checked>
+                                <label class="status-label present">Present</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Submit Attendance</button>
+                   
+                    <p id="submit-confirm" class="submit-message"></p>
+                </form>
+            </section>
+
+            <!-- Side Cards -->
+            <aside class="sidebar">
+                <!-- Class Overview Card -->
+                <div class="card overview-card">
+                    <h3>Class Overview</h3>
+                    <p><strong>Total Students:</strong> 35</p>
+                    <p><strong>Course:</strong> Data Structures</p>
+                    <p><strong>Today's Attendance:</strong> <span id="attendance-stat">--%</span></p>
+                </div>
+
+                <!-- Review Feedback Card -->
+                <div class="card feedback-card">
+                    <h3>Student Feedback</h3>
+                    <p>Review feedback submitted by students for your courses.</p>
+                    <a href="#" class="feedback-btn">View All Feedback</a>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- The <script> block has been removed. -->
+    
+</body>
+</html>
+
